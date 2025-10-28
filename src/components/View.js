@@ -5,7 +5,7 @@ function View() {
   const [users, setUsers] = useState([]);
 
   const loadData = () => {
-    axios.get("http://localhost:5000/api/users")
+    axios.get("https://enroll-system-backend.onrender.com/api/users")
       .then(res => setUsers(res.data))
       .catch(err => console.error(err));
   };

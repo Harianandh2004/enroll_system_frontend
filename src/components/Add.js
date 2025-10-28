@@ -11,7 +11,7 @@ function Add() {
       return;
     }
 
-    axios.post("http://localhost:5000/api/users", { name, role })
+    axios.post("https://enroll-system-backend.onrender.com/api/users", { name, role })
       .then(() => {
         alert("✅ User added successfully!");
         setName("");

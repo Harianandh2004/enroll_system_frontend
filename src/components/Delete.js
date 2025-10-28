@@ -10,7 +10,7 @@ function Delete() {
       return;
     }
 
-    axios.delete(`http://localhost:5000/api/users/${id}`)
+    axios.delete(`https://enroll-system-backend.onrender.com/api/users/${id}`)
       .then(() => alert("✅ User deleted"))
       .catch(err => {
         if (err.response && err.response.status === 404)

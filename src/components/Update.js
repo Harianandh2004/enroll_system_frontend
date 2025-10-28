@@ -12,7 +12,7 @@ function Update() {
       return;
     }
 
-    axios.put(`http://localhost:5000/api/users/${id}`, { name, role })
+    axios.put(`https://enroll-system-backend.onrender.com/api/users/${id}`, { name, role })
       .then(() => alert("✅ User updated!"))
       .catch(err => {
         if (err.response && err.response.status === 404)
